@@ -4,10 +4,10 @@ Desarrollador de software enfocado en la creación de aplicaciones web, apps nat
 
 ## Proyectos destacados
 
-**Balance**: Gestiona tu dinero y tus metas.
+- **Balance**: Gestiona tu dinero y tus metas.
 `Typescript, SwiftUI, HTML, JS, CSS, Supabase` · [Web](https://holabalance.netlify.app/) · [Repositorio](https://github.com/mariomncbo/balance)
 
-**WorkBoard**: Gestiona tu dinero y tus metas.
+- **WorkBoard**: Gestiona tu dinero y tus metas.
 `Typescript, Swift, SwiftUI, HTML, JS, CSS, Supabase` · [Web](https://getworkboard.netlify.app/) · [Repositorio](https://github.com/mariomncbo/workboard)
 
 ## Uso en proyectos
